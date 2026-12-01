@@ -1897,15 +1897,21 @@ main {
   .how-i-work .section-top {
     margin-bottom: min(16px, 1svh);
   }
+  .how-i-work .section-top {
+    flex-shrink: 0;
+  }
   .how-i-work h2 {
-    font-size: min(clamp(36px, 5vw, 80px), 6.5svh);
-    margin-bottom: 0.65em;
+    /* Larger sheet heading (nitpick 1B); spare height is shared evenly
+       above the heading, around the diagram and above the stats. */
+    font-size: min(clamp(48px, 7vw, 124px), 10.2svh);
+    margin-top: auto;
+    margin-bottom: 0.5em;
   }
   .how-statement {
-    font-size: min(56px, 4.5svh);
+    font-size: min(72px, 6svh);
   }
   .how-statement span {
-    font-size: min(60px, 4.8svh);
+    font-size: min(78px, 6.4svh);
   }
   .workflow-desktop {
     /* 880 / 960 * 12 = 11px. Below 700px tall, preserve this
@@ -1964,5 +1970,37 @@ main {
   .primary:hover,
   .link-tile:hover {
     transform: none;
+  }
+}
+
+/* Heading shadows (nitpick): How I work 5px, footer 6px. Phone keeps its own. */
+@media (min-width: 768px) {
+  .how-i-work h2 {
+    text-shadow: 5px 5px 0 var(--color-shadow);
+  }
+  .footer h2 {
+    text-shadow: 6px 6px 0 var(--color-shadow);
+  }
+}
+/* Step 06 label: two lines so it stays inside the AI lane. At 1024-1279
+   the enlarged labels would touch step 05, so it shifts right into the
+   free space under step 07. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .workflow-desktop .step-06-two {
+    transform: translateX(26px);
+  }
+  .how-i-work h2 {
+    /* Narrow desktops: the rail leaves less room, keep the heading inside. */
+    font-size: min(6.2vw, 10.2svh);
+  }
+}
+/* 1151-1279 had the same 02/03 and 07/08 label collisions that
+   1024-1150 already staggers; apply the same stagger. */
+@media (min-width: 1151px) and (max-width: 1279px) {
+  .workflow-desktop .step-label:has(tspan[x="272"]) {
+    transform: translateY(40px);
+  }
+  .workflow-desktop .step-label:has(tspan[x="662"]) {
+    transform: translateY(-44px);
   }
 }
