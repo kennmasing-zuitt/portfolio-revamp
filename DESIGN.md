@@ -285,7 +285,7 @@ Type carries the architect-to-developer story.
 - **Selected work:** one featured card (Masing's Business Platform), then two in-progress projects side by side (Agentic Loop, Amplified Hollow), then three static sites in a row (Kisetsu Spa, Hiraya, AltMobility). Sibling cards share the tallest card's height. Text adjusts; cards never widen past the column.
 - **How I work (second hero):** the Mid band. Hollow "AI does the legwork." and "I make the CALLS", then two lanes, ME and AI, with the 11 steps as nodes passing between them; ME+AI steps sit on the line between the lanes; the three approvals are yellow nodes. Plan / Build / Ship brackets under the lanes, and three numbers (98 ticketed PRs, 3 approval gates, 2 AI models). Step labels are at most 76px wide and never cross a path.
 - **Toolbelt:** four rows (Frontend, Backend & Data, Cloud & DevOps, AI & Automation), each a row of 96px logo tiles with the name under each tile.
-- **Footer:** Deep band. "Let's build." in Display Section, one line, the yellow "Email me", links (GitHub, LinkedIn, CV), and a title block on the right (Drawn by, Sheet 05 / 05, Updated, Scale, Location, ©). It replaces a separate contact card.
+- **Footer:** Deep band. "Let's build." in Display Section, one line, with a pixel chibi lying on its baseline to the right (see `footer-chibi`, 1640px and wider only), the yellow "Email me", links (GitHub, LinkedIn, CV), and a title block on the right (Drawn by, Sheet 05 / 05, Updated, Scale, Location, ©). It replaces a separate contact card.
 - **Rhythm:** sections are separated by `module` (120px). The page alternates loud and calm: Deep, Sheet, Mid, Sheet, Deep.
 - **Phone (390):** see the `Prototypes v2` page in Figma. The rail becomes a sticky top bar with a menu; everything stacks in one column with 20px margins; the two lanes turn into one vertical spine (ME steps on the left, AI on the right).
 
@@ -312,6 +312,7 @@ Depth is a hard violet shadow, never blur and never ink. Cards and buttons: `box
 - `chip`, `status`: tech stack tags and live/in-progress states.
 - `step-node` and variants: the "How I work" lanes. ME = violet, AI = surface, approvals = yellow, Repeat = teal.
 - `title-block`: the drafting table in the hero and footer, 2px ruled cells, labels over Data values.
+- `footer-chibi`: the same character lying on his stomach, typing on a laptop (`site/assets/media/kenneth-chibi-lying.png`, 122×77). Drawn as the footer heading's `::after`, sized in em (1.697em × 0.824em before `scaleY(1.3)`) so one sprite pixel matches the hero chibi's at 1440×900. Sits on the "Let's build." baseline, right of the full stop; shown only at 1640px and wider, where it clears the title block. `image-rendering: pixelated`, no shadow, decorative.
 - `hero-chibi`: decorative pixel sprite of Kenneth waving (`site/assets/media/kenneth-chibi.png`, 83×148, muted palette, darker skin). Drawn as the heading's `::after`, sized in em so it follows the screen-fit heading: 0.664em × 0.911em before the heading's `scaleY(1.3)`, so it spans 1.184em, from just above the ascenders of "buildings." to just below its baseline. Shown with `image-rendering: pixelated`, no hard shadow, not announced to screen readers, desktop only.
 - `blueprint-grid`: decorative grid lines, `aria-hidden`.
 - `field`, `field-error`: for a future contact form.
