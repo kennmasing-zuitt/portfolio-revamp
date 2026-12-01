@@ -1,31 +1,31 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
-<!-- Theme review card for Tender Tectonics. Fonts from Google Fonts. Sample copy is from portfolio.masings.com. -->
+<!-- Theme review card for Tender Tectonics (v2 Blueprint colours; layout from v1, see Figma Prototypes v2 for the approved page). Fonts from Google Fonts. Sample copy is from portfolio.masings.com. -->
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono&family=Silkscreen&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#F3EDE0;--card:#FAF7EF;--ink:#212529;--yellow:#F2D378;--violet:#706993;--violet-t:#5A547D;--teal:#2E4C46;--slate:#5C6B73;--con:#C4BFD6;--lat:#C8C6BE;--err:#A6382B}
+:root{--paper:#E9EFF5;--card:#F6F9FC;--ink:#14304F;--yellow:#F2D378;--violet:#706993;--violet-t:#5A547D;--teal:#2E4C46;--slate:#4F6478;--con:#9DB8D6;--lat:#9DB8D6;--err:#A6382B;--deep:#173B6C}
 *{box-sizing:border-box;margin:0}
 body{width:1440px;background:var(--paper);color:var(--ink);font:16px/1.6 'Instrument Sans',sans-serif;padding:72px 80px 96px}
 .lbl{font:700 12px/1.2 'Instrument Sans';letter-spacing:.24em;text-transform:uppercase}
 .mono{font-family:'JetBrains Mono',monospace}
 header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--ink);padding-bottom:20px}
 .hero{position:relative;padding:64px 0 40px;display:grid;grid-template-columns:1fr 380px;gap:48px;
- background-image:linear-gradient(90deg,rgba(196,191,214,.55) 1px,transparent 1px),linear-gradient(rgba(196,191,214,.55) 1px,transparent 1px);background-size:60px 60px;
+ background-image:linear-gradient(90deg,rgba(157,184,214,.6) 1px,transparent 1px),linear-gradient(rgba(157,184,214,.6) 1px,transparent 1px);background-size:60px 60px;
  -webkit-mask-image:none}
 h1{font:400 128px/.85 Gloock,serif;color:transparent;-webkit-text-stroke:2px var(--ink);transform:scaleY(1.45);transform-origin:top left;margin-bottom:calc(1.2em + 16px);text-shadow:6px 6px 0 var(--violet);letter-spacing:.01em}
 h1 .dig{font-family:Silkscreen;-webkit-text-stroke:0;color:var(--teal);text-shadow:none;font-size:.62em;letter-spacing:.02em}
 .sub{max-width:520px;color:var(--slate);margin-top:-8px}
 .btns{display:flex;gap:24px;margin-top:32px;align-items:center}
-.btn{display:inline-flex;align-items:center;height:52px;padding:0 28px;border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--ink)}
-.btn.p{background:var(--yellow);transform:rotate(-5deg)}
+.btn{display:inline-flex;align-items:center;height:52px;padding:0 28px;border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--violet)}
+.btn.p{background:var(--yellow)}
 .btn.s{background:var(--card)}
 .side{display:flex;flex-direction:column;gap:24px}
-.card{background:var(--card);border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--ink);padding:24px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--violet);padding:24px}
 .metric .n{font:400 40px/1 'JetBrains Mono';margin-top:10px}
 .metric .px{font:400 48px/1 Silkscreen;color:var(--teal);margin-top:10px}
 .row{display:grid;grid-template-columns:repeat(11,1fr);gap:18px;margin:56px 0 18px}
-.step{aspect-ratio:1;border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink);padding:12px;font:12px 'JetBrains Mono';color:var(--slate);background:var(--card)}
-.step.me{background:var(--violet);color:var(--card)}.step.go{background:var(--yellow);color:var(--ink);transform:rotate(-7deg) translateY(-8px)}.step.loop{background:var(--teal);color:var(--card)}
+.step{aspect-ratio:1;border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--violet);padding:12px;font:12px 'JetBrains Mono';color:var(--slate);background:var(--card)}
+.step.me{background:var(--violet);color:var(--card)}.step.go{background:var(--yellow);color:var(--ink)}.step.loop{background:var(--teal);color:var(--card)}
 .thread{height:2px;background:var(--ink);margin-bottom:56px}
 .lower{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
 .sw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -61,10 +61,10 @@ footer{display:flex;justify-content:space-between;border-top:3px solid var(--ink
    <div style="background:var(--yellow)"><b>Butter</b><span class="mono">#F2D378</span></div>
    <div style="background:var(--violet);color:var(--card)"><b>Dusk Violet</b><span class="mono">#706993</span></div>
    <div style="background:var(--teal);color:var(--card)"><b>Pine Teal</b><span class="mono">#2E4C46</span></div>
-   <div style="background:var(--paper)"><b>Paper</b><span class="mono">#F3EDE0</span></div>
-   <div style="background:var(--card)"><b>Card</b><span class="mono">#FAF7EF</span></div>
-   <div style="background:var(--ink);color:var(--card)"><b>Ink</b><span class="mono">#212529</span></div>
-   <div style="background:var(--slate);color:var(--card)"><b>Slate</b><span class="mono">#5C6B73</span></div>
+   <div style="background:var(--paper)"><b>Paper</b><span class="mono">#E9EFF5</span></div>
+   <div style="background:var(--card)"><b>Card</b><span class="mono">#F6F9FC</span></div>
+   <div style="background:var(--ink);color:var(--card)"><b>Ink</b><span class="mono">#14304F</span></div>
+   <div style="background:var(--slate);color:var(--card)"><b>Slate</b><span class="mono">#4F6478</span></div>
    <div style="background:var(--err);color:var(--card)"><b>Brick</b><span class="mono">#A6382B</span></div>
   </div>
  </div>

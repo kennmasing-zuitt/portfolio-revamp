@@ -1,0 +1,29 @@
+/* Deep and Mid colour modes for Tender Tectonics v2 (see DESIGN.md › Colors).
+   theme.css (exported from DESIGN.md) holds the Sheet mode; these classes redefine the
+   same tokens on a band. Hand-written: DESIGN.md front matter holds one mode only. */
+
+.mode-deep {
+  --color-background: #173b6c;
+  --color-surface: #1f4a82;
+  --color-tile: #f6f9fc;
+  --color-text: #f3f6fa;
+  --color-text-muted: #b9cbe0;
+  --color-secondary-text: #d2cdf0;
+  --color-tertiary: #7fd1c0;
+  --color-shadow: #9c95c4;
+  --color-grid: #4c77ac;
+  --color-error: #ffa08f;
+}
+
+.mode-mid {
+  --color-background: #2c5a93;
+  --color-surface: #30609c;
+  --color-tile: #f6f9fc;
+  --color-text: #f3f6fa;
+  --color-text-muted: #d6e2f0;
+  --color-secondary-text: #e4e0f7;
+  --color-tertiary: #a8e8da;
+  --color-shadow: #b3ade0;
+  --color-grid: #6e94c4;
+  --color-error: #ffd2ca;
+}
