@@ -282,7 +282,7 @@ ol {
 }
 .rail .role {
   margin-top: 20px;
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.18em;
 }
 .rail .small {
@@ -333,7 +333,7 @@ ol {
   text-transform: uppercase;
   color: var(--color-tertiary);
   font:
-    700 10px/1.5 var(--font-label),
+    700 11px/1.5 var(--font-label),
     sans-serif;
   letter-spacing: 0.16em;
 }
@@ -372,7 +372,7 @@ ol {
   width: 100%;
 }
 .elsewhere .label {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--color-secondary-text);
 }
 .socials {
@@ -589,7 +589,7 @@ main {
   color: var(--color-tertiary);
 }
 .delivery .label {
-  font-size: 10px;
+  font-size: 11px;
 }
 .project-row {
   display: grid;
@@ -613,7 +613,7 @@ main {
   gap: 4px;
 }
 .three .chips li {
-  font-size: 10px;
+  font-size: 11px;
   padding: 4px 6px;
 }
 .how-i-work {
@@ -718,7 +718,7 @@ main {
   color: var(--color-tertiary);
 }
 .workflow-stats .label {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--color-text-muted);
 }
 .workflow-mobile {
@@ -811,7 +811,7 @@ main {
   margin-top: 24px;
 }
 .footer-actions > a:not(.primary) {
-  font: 700 10px/1.2 var(--font-label);
+  font: 700 11px/1.2 var(--font-label);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--color-text-muted);
@@ -946,7 +946,7 @@ main {
     font-size: 26px;
   }
   .three .chips li {
-    font-size: 9px;
+    font-size: 11px;
   }
   .how-i-work {
     padding: 56px 48px;
@@ -961,7 +961,7 @@ main {
     gap: 8px;
   }
   .workflow-stats .label {
-    font-size: 9px;
+    font-size: 11px;
   }
   .tool-group {
     grid-template-columns: 140px minmax(0, 1fr);
@@ -991,11 +991,11 @@ main {
     font-size: 18px;
   }
   .hero-top nav a {
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 0.16em;
   }
   .hero-top .primary {
-    font-size: 10px;
+    font-size: 11px;
     padding: 14px 18px;
   }
   .hero {
@@ -1014,7 +1014,7 @@ main {
     gap: 32px;
   }
   .hero-licence .label {
-    font-size: 10px;
+    font-size: 11px;
   }
   .title-block {
     width: 330px;
@@ -1102,7 +1102,7 @@ main {
     width: 44px;
     height: 44px;
     background: transparent;
-    border: 2px solid currentColor;
+    border: 2px solid var(--color-text);
     border-radius: 6px;
     font-size: 24px;
     line-height: 1;
@@ -1210,7 +1210,7 @@ main {
     margin-top: 40px;
   }
   .hero-licence .label {
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.5;
   }
   .body-layout {
@@ -1316,7 +1316,7 @@ main {
   }
   .hero-licence .label {
     max-width: 320px;
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.6;
     letter-spacing: 0.2em;
   }
@@ -1336,7 +1336,7 @@ main {
     padding: 10px;
   }
   .title-block dt {
-    font-size: 10px;
+    font-size: 11px;
     margin-bottom: 6px;
   }
   .title-block dd {
@@ -1473,7 +1473,7 @@ main {
     gap: 12px;
   }
   .how-i-work .section-top .meta {
-    font-size: 10px;
+    font-size: 11px;
   }
   .how-i-work h2 {
     font-size: 48px;
@@ -1515,7 +1515,7 @@ main {
     color: var(--color-text-muted);
     padding: 12px 16px;
     margin-bottom: 8px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .mobile-step {
     position: relative;
@@ -1572,7 +1572,7 @@ main {
   }
   .step-copy .label {
     display: block;
-    font-size: 9px;
+    font-size: 11px;
     color: var(--color-text-muted);
     margin-bottom: 4px;
   }
@@ -1601,7 +1601,7 @@ main {
     font-size: 32px;
   }
   .workflow-stats .label {
-    font-size: 10px;
+    font-size: 11px;
   }
   .toolbelt {
     padding-top: 64px;
@@ -1638,7 +1638,7 @@ main {
     width: 60px;
   }
   .tool-group li > span {
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.4;
     margin-top: 12px;
   }
@@ -1671,7 +1671,7 @@ main {
   }
   .footer-actions > a:not(.primary) {
     text-align: center;
-    font-size: 10px;
+    font-size: 11px;
   }
   .footer .title-block {
     margin-top: 40px;
@@ -1683,7 +1683,7 @@ main {
     font-size: 11px;
   }
   .footer .title-block dt {
-    font-size: 10px;
+    font-size: 11px;
   }
   .mobile-header .brand {
     font-size: 18px;
