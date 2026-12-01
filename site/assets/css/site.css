@@ -1847,6 +1847,110 @@ main {
     font-size: 58px;
   }
 }
+/* Desktop sheets use height as well as width. Keep these overrides isolated
+   from the approved phone/tablet layouts and after the width breakpoints. */
+@media (min-width: 1024px) {
+  .hero {
+    height: 100vh;
+    height: 100svh;
+    min-height: 640px;
+    display: flex;
+    flex-direction: column;
+    padding-inline: max(56px, calc((100% - 1600px) / 2));
+    padding-bottom: clamp(24px, 3svh, 48px);
+  }
+  .hero-top {
+    height: clamp(80px, 11svh, 114px);
+    flex-shrink: 0;
+  }
+  .hero-body {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    flex-direction: column;
+    padding-top: clamp(20px, 3svh, 48px);
+  }
+  .hero h1 {
+    font-size: min(clamp(4.5rem, 1rem + 16.25vw, 15.625rem), 18svh);
+    /* Two lines stretched by 1.3 need .552em beyond their line boxes.
+       The remaining space clears the unchanged 10px hard shadow. */
+    margin-bottom: 0.72em;
+  }
+  .hero-statement {
+    font-size: min(clamp(50px, 6.67vw, 96px), 7svh);
+  }
+  .hero-statement span {
+    font-size: min(clamp(44px, 7.22vw, 104px), 7.5svh);
+  }
+  .hero-bottom {
+    margin-top: auto;
+    padding-top: 20px;
+  }
+  .how-i-work {
+    /* Full-bleed grid, centred content no wider than 1200px. */
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    padding: min(24px, 1.6svh) max(32px, calc((100% - 1200px) / 2));
+  }
+  .how-i-work .section-top {
+    margin-bottom: min(16px, 1svh);
+  }
+  .how-i-work h2 {
+    font-size: min(clamp(36px, 5vw, 80px), 6.5svh);
+    margin-bottom: 0.65em;
+  }
+  .how-statement {
+    font-size: min(56px, 4.5svh);
+  }
+  .how-statement span {
+    font-size: min(60px, 4.8svh);
+  }
+  .workflow-desktop {
+    /* 880 / 960 * 12 = 11px. Below 700px tall, preserve this
+       readability floor rather than forcing the sheet into one screen. */
+    width: min(100%, max(880px, calc((100svh - 310px) * 960 / 445)));
+    max-width: 1100px;
+    height: auto;
+    margin: auto;
+    flex-shrink: 0;
+  }
+  .workflow-stats {
+    margin: 0;
+    padding-top: min(24px, 1.5svh);
+    gap: 24px;
+  }
+  .workflow-stats strong {
+    font-size: min(40px, 4.5svh);
+  }
+}
+/* Keep viewBox text readable before the diagram reaches its 880px floor. */
+@media (min-width: 1151px) and (max-width: 1279px) {
+  .workflow-desktop .step-label,
+  .workflow-desktop .lane-name,
+  .workflow-desktop .phase {
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+}
+/* On narrow desktop sheets enlarge SVG type in viewBox coordinates and
+   stagger crowded labels into the free space around their nodes. */
+@media (min-width: 1024px) and (max-width: 1150px) {
+  .workflow-desktop .step-label,
+  .workflow-desktop .lane-name,
+  .workflow-desktop .phase,
+  .workflow-desktop .phase-sub {
+    font-size: 16px;
+    letter-spacing: 0;
+  }
+  .workflow-desktop .step-label:has(tspan[x="272"]) {
+    transform: translateY(40px);
+  }
+  .workflow-desktop .step-label:has(tspan[x="662"]) {
+    transform: translateY(-44px);
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
