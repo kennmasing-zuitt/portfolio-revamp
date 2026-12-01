@@ -253,10 +253,21 @@ ol {
   color: var(--color-text);
   font-size: 12px;
 }
-/* The location cell holds the longest text, so the right column takes the
-   spare width and keeps it to two lines. */
-.hero .title-block {
-  grid-template-columns: auto minmax(0, 1fr);
+/* Both columns size to their content and share the spare width, so the
+   two-line location never wraps to a third line. */
+.hero .title-block,
+.footer .title-block {
+  grid-template-columns: auto auto;
+}
+/* Footer on desktop: the right column keeps 196px where there is room,
+   the left never drops below the location's width. */
+@media (min-width: 1024px) {
+  .footer .title-block {
+    grid-template-columns: minmax(max-content, calc(100% - 196px)) minmax(
+        0,
+        1fr
+      );
+  }
 }
 .body-layout {
   display: grid;
@@ -1144,7 +1155,7 @@ main {
     font-size: 100px;
   }
   .footer .title-block {
-    width: 340px;
+    width: 380px;
   }
   .footer-actions {
     gap: 16px;
