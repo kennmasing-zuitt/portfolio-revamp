@@ -1,6 +1,6 @@
 # portfolio-revamp
 
-The next version of Kenneth Masing's portfolio ([portfolio.masings.com](https://portfolio.masings.com)), redesigned in the **Tender Tectonics** language: an architect's drafting sheet turning into software.
+Kenneth Masing's portfolio, live at [kenneth.masings.com](https://kenneth.masings.com) (replaces portfolio.masings.com, which redirects here), designed in the **Tender Tectonics** language: an architect's drafting sheet turning into software.
 
 ## Design
 
@@ -50,4 +50,4 @@ The PR does not deploy or change repository settings. After merge, configure the
 kenneth -> kennmasing-zuitt.github.io.
 ```
 
-`site/CNAME` already contains the domain. Confirm domain verification and HTTPS availability in Pages after DNS resolves. The current `portfolio.masings.com` site and its PDF CV are separate and unchanged.
+`site/CNAME` already contains the domain. Confirm domain verification and HTTPS availability in Pages after DNS resolves. The public CV is `site/cv.pdf`, built from `~/documents/cv/cv_content.py` with `CV_PUBLIC=1 make_cv.py` (no phone number).
