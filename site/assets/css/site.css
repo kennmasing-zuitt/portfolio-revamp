@@ -253,6 +253,11 @@ ol {
   color: var(--color-text);
   font-size: 12px;
 }
+/* The location cell holds the longest text, so the right column takes the
+   spare width and keeps it to two lines. */
+.hero .title-block {
+  grid-template-columns: auto minmax(0, 1fr);
+}
 .body-layout {
   display: grid;
   grid-template-columns: 320px minmax(0, 1fr);
@@ -452,6 +457,70 @@ main {
   line-height: 1.5;
   color: var(--color-text-muted);
   margin-top: 8px;
+}
+.hero-years {
+  color: var(--color-text);
+}
+/* Experience panel under the timeline: one drawn box, three columns. */
+.experience {
+  margin-top: 64px;
+  border: 2px solid var(--color-text);
+  background: var(--color-tile);
+  box-shadow: 6px 6px 0 var(--color-shadow);
+}
+.experience-head {
+  padding: 20px 24px;
+  border-bottom: 2px solid var(--color-text);
+}
+.experience-head h3 {
+  font:
+    600 24px/1.2 var(--font-title),
+    sans-serif;
+  margin-top: 6px;
+}
+.experience-head p:last-child {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+}
+.experience-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.experience-cols > div {
+  padding: 20px 24px;
+}
+.experience-cols > div + div {
+  border-left: 2px solid var(--color-text);
+}
+.experience h4 {
+  margin: 0;
+}
+.experience ul {
+  margin-top: 10px;
+  padding-left: 18px;
+  list-style: square;
+}
+.experience li {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 6px;
+}
+@media (max-width: 767px) {
+  .experience {
+    margin-top: 40px;
+  }
+  .experience-cols {
+    grid-template-columns: 1fr;
+  }
+  .experience-cols > div + div {
+    border-left: 0;
+    border-top: 2px solid var(--color-text);
+  }
+  .experience-head,
+  .experience-cols > div {
+    padding: 16px;
+  }
 }
 .section-top {
   display: flex;
@@ -860,6 +929,13 @@ main {
   }
 }
 @media (min-width: 1024px) and (max-height: 850px) {
+  /* Short laptop screens: a tighter title block keeps the hero on one screen. */
+  .hero .title-block > div {
+    padding: 8px 16px;
+  }
+  .hero .title-block dt {
+    margin-bottom: 4px;
+  }
   .rail-inner {
     padding: 28px 32px 20px;
     min-height: 0;
