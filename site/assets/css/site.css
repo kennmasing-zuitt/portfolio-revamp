@@ -2054,7 +2054,7 @@ main {
 }
 
 /* Footer chibi: a 122x77 pixel sprite lying on his stomach, typing, right
-   of "Let's build.", 32px below the baseline at 140px. Same pixel size as the hero chibi at
+   of "Let's build.", 16px below the baseline at 140px. Same pixel size as the hero chibi at
    1440x900, so the two heads match. Shown only where the line has room
    before the title block; hidden on narrower screens. */
 @media (min-width: 1640px) {
@@ -2065,7 +2065,7 @@ main {
     content: "";
     position: absolute;
     left: 5.029em;
-    top: 0.2051em;
+    top: 0.1172em;
     width: 1.697em;
     height: 0.824em;
     background: url("../media/kenneth-chibi-lying.png") 0 0 / 100% 100%
