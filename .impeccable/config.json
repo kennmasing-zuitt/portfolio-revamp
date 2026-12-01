@@ -1,0 +1,80 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "hard-offset-shadow",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.390Z",
+        "reason": "User confirmed approved Tender Tectonics v2: DESIGN.md explicitly requires hard violet shadows on cards, buttons and tiles."
+      },
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.403Z",
+        "reason": "User confirmed approved blueprint composition: DESIGN.md requires a 40px drafting grid with stronger 200px lines."
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.419Z",
+        "reason": "User confirmed footer composition explicitly includes Contact label above the hollow Let us build heading."
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.434Z",
+        "reason": "User confirmed approved typography explicitly requires Instrument Sans 400/600/700."
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgb(127, 209, 192)",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.448Z",
+        "reason": "Agent: documented Deep/Mid mode token in DESIGN.md Colors and docs/design/theme-modes.css, not palette drift."
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgb(185, 203, 224)",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.461Z",
+        "reason": "Agent: documented Deep/Mid mode token in DESIGN.md Colors and docs/design/theme-modes.css, not palette drift."
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgb(168, 232, 218)",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.475Z",
+        "reason": "Agent: documented Deep/Mid mode token in DESIGN.md Colors and docs/design/theme-modes.css, not palette drift."
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgb(214, 226, 240)",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T10:27:00.490Z",
+        "reason": "Agent: documented Deep/Mid mode token in DESIGN.md Colors and docs/design/theme-modes.css, not palette drift."
+      }
+    ]
+  }
+}
