@@ -677,6 +677,16 @@ main {
   margin-top: 40px;
   align-items: stretch;
 }
+/* Group labels in the work grid: ongoing work, then client and early sites. */
+.work-group {
+  margin-top: 56px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--color-text);
+  color: var(--color-text-muted);
+}
+.work-group + .project-row {
+  margin-top: 24px;
+}
 .two {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
