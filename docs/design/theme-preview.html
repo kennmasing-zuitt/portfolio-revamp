@@ -1,0 +1,90 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Theme review card for Tender Tectonics. Fonts from Google Fonts. Sample copy is from portfolio.masings.com. -->
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F3EDE0;--card:#FAF7EF;--ink:#212529;--yellow:#F2D378;--violet:#706993;--violet-t:#5A547D;--teal:#2E4C46;--slate:#5C6B73;--con:#C4BFD6;--lat:#C8C6BE;--err:#A6382B}
+*{box-sizing:border-box;margin:0}
+body{width:1440px;background:var(--paper);color:var(--ink);font:16px/1.6 'Instrument Sans',sans-serif;padding:72px 80px 96px}
+.lbl{font:700 12px/1.2 'Instrument Sans';letter-spacing:.24em;text-transform:uppercase}
+.mono{font-family:'JetBrains Mono',monospace}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--ink);padding-bottom:20px}
+.hero{position:relative;padding:64px 0 40px;display:grid;grid-template-columns:1fr 380px;gap:48px;
+ background-image:linear-gradient(90deg,rgba(196,191,214,.55) 1px,transparent 1px),linear-gradient(rgba(196,191,214,.55) 1px,transparent 1px);background-size:60px 60px;
+ -webkit-mask-image:none}
+h1{font:400 128px/.85 Gloock,serif;color:transparent;-webkit-text-stroke:2px var(--ink);transform:scaleY(1.45);transform-origin:top left;margin-bottom:calc(1.2em + 16px);text-shadow:6px 6px 0 var(--violet);letter-spacing:.01em}
+h1 .dig{font-family:Silkscreen;-webkit-text-stroke:0;color:var(--teal);text-shadow:none;font-size:.62em;letter-spacing:.02em}
+.sub{max-width:520px;color:var(--slate);margin-top:-8px}
+.btns{display:flex;gap:24px;margin-top:32px;align-items:center}
+.btn{display:inline-flex;align-items:center;height:52px;padding:0 28px;border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--ink)}
+.btn.p{background:var(--yellow);transform:rotate(-5deg)}
+.btn.s{background:var(--card)}
+.side{display:flex;flex-direction:column;gap:24px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--ink);padding:24px}
+.metric .n{font:400 40px/1 'JetBrains Mono';margin-top:10px}
+.metric .px{font:400 48px/1 Silkscreen;color:var(--teal);margin-top:10px}
+.row{display:grid;grid-template-columns:repeat(11,1fr);gap:18px;margin:56px 0 18px}
+.step{aspect-ratio:1;border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink);padding:12px;font:12px 'JetBrains Mono';color:var(--slate);background:var(--card)}
+.step.me{background:var(--violet);color:var(--card)}.step.go{background:var(--yellow);color:var(--ink);transform:rotate(-7deg) translateY(-8px)}.step.loop{background:var(--teal);color:var(--card)}
+.thread{height:2px;background:var(--ink);margin-bottom:56px}
+.lower{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sw div{height:120px;border:2px solid var(--ink);border-radius:12px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1.5px solid var(--ink);border-radius:999px;padding:4px 12px;font:13px 'JetBrains Mono'}
+.st{display:flex;align-items:center;gap:10px;color:var(--teal);margin-top:16px}.st i{width:12px;height:12px;background:var(--teal);display:block}
+h2{font:400 40px/1.05 Gloock;margin:6px 0 10px}
+a{color:var(--violet-t)}
+.field{height:52px;border:2px solid var(--ink);border-radius:6px;background:var(--card);padding:14px 16px;margin-top:8px}
+.err{color:var(--err);font-size:14px;margin-top:8px}
+footer{display:flex;justify-content:space-between;border-top:3px solid var(--ink);margin-top:72px;padding-top:20px}
+</style></head><body>
+<header><span class="lbl">K. M. Masing &nbsp;/&nbsp; <span style="color:var(--violet-t)">Full-stack &amp; AI engineer</span></span><span class="lbl" style="color:var(--slate)">14.5794 N &nbsp; 121.0359 E</span></header>
+<section class="hero">
+ <div>
+  <h1>Architect of<br>digital <span class="dig">BUILDS</span></h1>
+  <p class="sub">Licensed architect turned engineer. Typed apps, one-command deploys, AI agents with human approval gates.</p>
+  <div class="btns"><a class="btn p lbl" style="color:var(--ink);text-decoration:none">Let's build</a><a class="btn s lbl" style="color:var(--ink);text-decoration:none">Download CV</a></div>
+ </div>
+ <div class="side">
+  <div class="card metric"><div class="lbl" style="color:var(--slate)">Commits shipped</div><div class="px">250+</div></div>
+  <div class="card metric"><div class="lbl" style="color:var(--slate)">POS MVP to production</div><div class="n">6 days</div><div class="st lbl"><i></i>Live in 3 branches</div></div>
+ </div>
+</section>
+<div class="row">
+ <div class="step me">01</div><div class="step">02</div><div class="step">03</div><div class="step go">04</div><div class="step">05</div><div class="step">06</div><div class="step me">07</div><div class="step me">08</div><div class="step">09</div><div class="step">10</div><div class="step loop">11</div>
+</div><div class="thread"></div>
+<section class="lower">
+ <div>
+  <span class="lbl" style="color:var(--violet-t)">Palette</span>
+  <div class="sw" style="margin-top:14px">
+   <div style="background:var(--yellow)"><b>Butter</b><span class="mono">#F2D378</span></div>
+   <div style="background:var(--violet);color:var(--card)"><b>Dusk Violet</b><span class="mono">#706993</span></div>
+   <div style="background:var(--teal);color:var(--card)"><b>Pine Teal</b><span class="mono">#2E4C46</span></div>
+   <div style="background:var(--paper)"><b>Paper</b><span class="mono">#F3EDE0</span></div>
+   <div style="background:var(--card)"><b>Card</b><span class="mono">#FAF7EF</span></div>
+   <div style="background:var(--ink);color:var(--card)"><b>Ink</b><span class="mono">#212529</span></div>
+   <div style="background:var(--slate);color:var(--card)"><b>Slate</b><span class="mono">#5C6B73</span></div>
+   <div style="background:var(--err);color:var(--card)"><b>Brick</b><span class="mono">#A6382B</span></div>
+  </div>
+ </div>
+ <div class="card">
+  <span class="lbl" style="color:var(--slate)">_01 &nbsp; 2023 - now</span>
+  <h2>Masing's Business Platform</h2>
+  <p style="font-size:14px;color:var(--slate)">Staff app, GraphQL API and booking site, deployed per client.</p>
+  <div class="chips"><span class="chip">Next.js</span><span class="chip">GraphQL</span><span class="chip">MongoDB</span><span class="chip">Terraform</span></div>
+  <p style="margin-top:16px"><a href="#">View case study</a></p>
+ </div>
+ <div class="card">
+  <span class="lbl" style="color:var(--slate)">Email</span>
+  <div class="field mono" style="font-size:14px">hello@</div>
+  <div class="err">&#9888; Enter a full email address.</div>
+  <div class="lbl" style="margin-top:22px;color:var(--slate)">Type</div>
+  <p style="font:400 28px/1.1 Gloock;margin-top:8px">Gloock</p>
+  <p style="font:400 22px/1.2 Silkscreen;color:var(--teal)">SILKSCREEN 98</p>
+  <p style="font:600 16px 'Instrument Sans'">Instrument Sans</p>
+  <p class="mono" style="font-size:14px">JetBrains Mono v0.4.2</p>
+ </div>
+</section>
+<footer><span class="lbl">K. M. Masing</span><span class="lbl" style="color:var(--slate)">Plan / Approve / Build / Ship</span></footer>
+</body></html>
