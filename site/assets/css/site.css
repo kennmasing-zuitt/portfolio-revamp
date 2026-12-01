@@ -2031,3 +2031,24 @@ main {
 .title-link:focus-visible span {
   text-decoration-thickness: 2px;
 }
+
+/* Desktop hero chibi: an 83x148 pixel sprite standing beside "buildings."
+   Sized in em so it follows the heading's screen-fit font size; the
+   heading's scaleY(1.3) stretches it to 1.184em, the height of the second
+   line. Decorative only, no shadow, hidden below 1024px. */
+@media (min-width: 1024px) {
+  .hero h1 {
+    position: relative;
+  }
+  .hero h1::after {
+    content: "";
+    position: absolute;
+    left: 4.5em;
+    top: 0.917em;
+    width: 0.664em;
+    height: 0.9108em;
+    background: url("../media/kenneth-chibi.png") 0 0 / 100% 100% no-repeat;
+    image-rendering: pixelated;
+    pointer-events: none;
+  }
+}
