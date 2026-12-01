@@ -1823,7 +1823,10 @@ main {
     max-width: 180px;
   }
   .mobile-step:not(.shared) .step-copy {
-    max-width: calc(50% - 60px);
+    /* Stop 12px short of the centre spine and let the spine show through:
+       the label box used to paint over it (gaps at steps 02 and 06). */
+    max-width: calc(50% - 72px);
+    background: transparent;
   }
   .footer {
     padding-top: 32px;
