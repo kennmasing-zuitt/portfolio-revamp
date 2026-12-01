@@ -280,7 +280,7 @@ Type carries the architect-to-developer story.
 
 - **Page skeleton (desktop, 1440):** full-width Deep hero (about 1160px tall) → a two-column body with a 320px sticky rail on the left and content on a 960px column (x 400–1360) → the Mid "How I work" band to the right of the rail → the Toolbelt → a full-width Deep footer. The rail ends where the footer starts.
 - **Rail:** `position: sticky; top: 0; height: 100vh`. Name, role, licence, the nav (Story, Work, How I work, Toolbelt, Contact, with the active link underlined at text width), "Open for work", coordinates, the yellow "Let's build", the CV link, then "Elsewhere" (GitHub, LinkedIn, Email).
-- **Hero:** top bar (name, the same five links, yellow "Let's build"), then "I drew buildings." in Display, then "Now I build SOFTWARE". A 40px blueprint grid (stronger every 200px), a dimension line with the licence line, and a drafting title block (Drawn 2015 · PRC, Built 2026 · TS + AI, Sheet 01 / 05, location) bottom right.
+- **Hero:** top bar (name, the same five links, yellow "Let's build"), then "I drew buildings." in Display, then "Now I build SOFTWARE". A 40px blueprint grid (stronger every 200px), a dimension line with the licence line, and a drafting title block (Drawn 2015 · PRC, Built 2026 · TS + AI, Sheet 01 / 05, location) bottom right. On desktop (1024px and wider) a pixel chibi of Kenneth stands right of "buildings.", as tall as that line (see `hero-chibi`); tablet and phone show no chibi.
 - **Story:** five dated chapters on a timeline (2013, 2015, 2019, 2021, 2026), years in Display Digital.
 - **Selected work:** one featured card (Masing's Business Platform), then two in-progress projects side by side (Agentic Loop, Amplified Hollow), then three static sites in a row (Kisetsu Spa, Hiraya, AltMobility). Sibling cards share the tallest card's height. Text adjusts; cards never widen past the column.
 - **How I work (second hero):** the Mid band. Hollow "AI does the legwork." and "I make the CALLS", then two lanes, ME and AI, with the 11 steps as nodes passing between them; ME+AI steps sit on the line between the lanes; the three approvals are yellow nodes. Plan / Build / Ship brackets under the lanes, and three numbers (98 ticketed PRs, 3 approval gates, 2 AI models). Step labels are at most 76px wide and never cross a path.
@@ -312,6 +312,7 @@ Depth is a hard violet shadow, never blur and never ink. Cards and buttons: `box
 - `chip`, `status`: tech stack tags and live/in-progress states.
 - `step-node` and variants: the "How I work" lanes. ME = violet, AI = surface, approvals = yellow, Repeat = teal.
 - `title-block`: the drafting table in the hero and footer, 2px ruled cells, labels over Data values.
+- `hero-chibi`: decorative pixel sprite of Kenneth waving (`site/assets/media/kenneth-chibi.png`, 83×148, muted palette, darker skin). Drawn as the heading's `::after`, sized in em so it follows the screen-fit heading: 0.664em × 0.911em before the heading's `scaleY(1.3)`, so it spans 1.184em, from just above the ascenders of "buildings." to just below its baseline. Shown with `image-rendering: pixelated`, no hard shadow, not announced to screen readers, desktop only.
 - `blueprint-grid`: decorative grid lines, `aria-hidden`.
 - `field`, `field-error`: for a future contact form.
 
