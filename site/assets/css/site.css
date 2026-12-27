@@ -712,7 +712,9 @@ main {
   border-bottom: 2px solid var(--color-text);
   color: var(--color-text-muted);
 }
-.work-group + .project-row {
+/* Every block that follows a group label (a card row or one wide card) sits 24px below it. */
+.work-group + .project-row,
+.work-group + .featured {
   margin-top: 24px;
 }
 .two {
