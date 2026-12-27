@@ -677,7 +677,35 @@ main {
   margin-top: 40px;
   align-items: stretch;
 }
-/* Group labels in the work grid: ongoing work, then client and early sites. */
+/* Demo sign-ins on a project card: role on the left, value on the right. */
+.demo-accounts {
+  margin: 0 0 20px;
+  border-top: 1px solid var(--color-grid);
+}
+.demo-accounts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--color-grid);
+}
+.demo-accounts dt {
+  font:
+    700 11px/1.4 var(--font-label),
+    sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+.demo-accounts dd {
+  margin: 0;
+  font:
+    400 13px/1.4 var(--font-data-md),
+    monospace;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+/* Group labels in the work grid: ongoing work, shipped work, then client and early sites. */
 .work-group {
   margin-top: 56px;
   padding-bottom: 10px;
@@ -1872,6 +1900,10 @@ main {
   }
   .project .delivery .label {
     display: none;
+  }
+  .project .demo-accounts {
+    order: 2;
+    margin-bottom: 16px;
   }
   .project .chips {
     order: 3;
